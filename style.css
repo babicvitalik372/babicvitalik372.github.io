@@ -3,3 +3,12 @@ header,footer{background:#111a2e;color:#fff;padding:18px 20px}header a,footer a{
 main{max-width:760px;margin:auto;padding:20px}.card{background:#fff;border-radius:14px;padding:18px 20px;margin:16px 0}
 .btn{display:inline-block;background:#ffc53d;color:#111a2e;font-weight:700;padding:11px 18px;border-radius:9px;text-decoration:none}
 .note{font-size:14px;color:#5b6275}
+.tools{position:sticky;top:0;background:#f6f5f2;padding:10px 0;z-index:5}.tools input{width:100%;box-sizing:border-box;font:17px system-ui;padding:12px 14px;border:2px solid #111a2e;border-radius:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.chip{border:2px solid #111a2e;background:#fff;border-radius:20px;padding:6px 14px;font:600 15px system-ui;cursor:pointer}.chip.on{background:#111a2e;color:#fff}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.item{background:#fff;border-radius:16px;overflow:hidden;position:relative;margin:0}.item img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;background:#ffc53d;color:#111a2e;font-weight:800;font-size:20px;padding:4px 12px;border-radius:10px}
+.item .in{padding:14px 16px 18px}.item h3{margin:0 0 6px;font-size:21px;line-height:1.25}.item .nm{font-size:14px;color:#5b6275;margin:0 0 8px}
+.proof{font-size:14px;color:#1b2233;background:#eef3e8;border-radius:8px;padding:6px 10px;margin:8px 0}
+.cta{display:block;text-align:center;background:#e4572e;color:#fff;font-weight:800;font-size:19px;padding:15px 12px;border-radius:12px;text-decoration:none;margin-top:10px}
+.hide{display:none}
