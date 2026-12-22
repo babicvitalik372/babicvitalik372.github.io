@@ -12,3 +12,9 @@ main{max-width:760px;margin:auto;padding:20px}.card{background:#fff;border-radiu
 .proof{font-size:14px;color:#1b2233;background:#eef3e8;border-radius:8px;padding:6px 10px;margin:8px 0}
 .cta{display:block;text-align:center;background:#e4572e;color:#fff;font-weight:800;font-size:19px;padding:15px 12px;border-radius:12px;text-decoration:none;margin-top:10px}
 .hide{display:none}
+.disc{background:#fff3d1;color:#111a2e;font-size:14px;padding:8px 20px;text-align:center}
+.tg{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#111a2e;color:#fff;border-radius:16px;padding:16px 18px;margin:14px 0}
+.tg b{font-size:19px;line-height:1.3}.tg span{display:block;font-size:14px;color:#c9d0e3}
+.tg a{background:#2aabee;color:#fff;font-weight:800;font-size:18px;padding:13px 22px;border-radius:12px;text-decoration:none;text-align:center;flex:1 1 220px}
+.item h3 a{color:inherit;text-decoration:none}.crumb{font-size:14px;color:#5b6275}.crumb a{color:#111a2e}
+.hero{width:100%;max-width:520px;display:block;margin:0 auto;border-radius:16px}.price{font-size:14px;color:#5b6275;text-align:center;margin:8px 0 0}
